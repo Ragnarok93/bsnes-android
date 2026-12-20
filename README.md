@@ -1,3 +1,13 @@
+# bsnes-android
+
+A standalone Android port of [bsnes](https://github.com/bsnes-emu/bsnes) is in planning. The first milestone is a root-free ARM64 build that can launch a game and preserve its saves. No Android APK is available from this fork yet.
+
+**[Android development roadmap](ROADMAP.md)** · Material 3 Expressive and One UI 9–inspired controls, internal resolution scaling, FSR, GSR1, GSR2 and optional LSFG frame generation.
+
+The original bsnes feature list and desktop build information follow below.
+
+---
+
 bsnes
 =====
 
